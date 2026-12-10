@@ -46,6 +46,7 @@ Since the extension is currently in development, you can install it manually in 
 2. Navigate to the extracted project folder.
 3. Select the folder containing the extension's `manifest.json` file.
 4. Click **Select Folder**.
+5. Note - **Select only the folder and not the files inside of it**.
 
 ### Step 5: Start Browsing!
 
@@ -91,7 +92,7 @@ More features, more protection, and a better browsing experience are on the way!
 | macOS Desktop | Available |
 | Laptop Browsers | Available |
 | Mobile Browsers | Coming Soon |
-| Mobile Ad-blocking Software | Planned |
+| Mobile Ad-blocking Software | Coming Soon |
 
 ## 🤝 Contributions
 
